@@ -16701,7 +16701,7 @@
                                 this.isSea = null === (n = t.isSea) || void 0 === n || n,
                                 this.isTest = null !== (r = t.isTest) && void 0 !== r && r,
                                 this.localStorageKey = "MHY_EXP_LIST_".concat(this.appId, "_").concat(this.isTest ? "test" : "prod", "_").concat(this.isSea ? "os" : "cn"),
-                                this.baseUrl = noProtocolHost,
+                                this.baseUrl = host,
                                 this.experimentData = this.getCached()
                             }
                             return Object.defineProperty(t, "init", {
@@ -16815,7 +16815,7 @@
                                                         }),
                                                         experiment_id: null === (o = t.experimentIdList) || void 0 === o ? void 0 : o.join(","),
                                                         params: t.params
-                                                    }, a = new XMLHttpRequest, c = "https://".concat(t.baseUrl, "/data_abtest_api/config/experiment/list");
+                                                    }, a = new XMLHttpRequest, c = "".concat(t.baseUrl, "/data_abtest_api/config/experiment/list");
                                                     a.open("POST", c, !0),
                                                     a.setRequestHeader("Content-Type", "application/json"),
                                                     a.timeout = t.timeout,

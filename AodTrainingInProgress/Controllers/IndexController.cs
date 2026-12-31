@@ -235,6 +235,9 @@ namespace AodTrainingInProgress.Controllers
             }
             switch (maxWeek)
             {
+                case 0:
+                    // Tutorial challenge: played before any week challenge is unlocked.
+                    break;
                 case 1:
                     if (request.Score >= 5000)
                     {

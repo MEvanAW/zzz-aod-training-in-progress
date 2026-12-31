@@ -1844,7 +1844,7 @@
                             t.API_ENVS = {
                                 PROD: {
                                     cn: "https://public-data-api.mihoyo.com",
-                                    sea: "https://localhost:7276"
+                                    sea: host
                                 },
                                 PRE: {
                                     cn: "https://pre-op-data-takumi.mihoyo.com",

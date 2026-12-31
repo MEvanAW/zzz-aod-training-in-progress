@@ -904,7 +904,6 @@
             )
         };
         s.pY.interceptors.request.use(function(e) {
-            const account = localStorage.getItem(ACCOUNT_KEY)
             var t = e.params
               , r = void 0 === t ? {} : t
               , a = function(e, t) {
@@ -931,7 +930,7 @@
                 return f
             }(e, d)
             , f = {
-                account: account ? account : void 0,
+                account: getAccount(),
                 badge_uid: R.roleInfo.game_uid,
                 badge_region: R.roleInfo.region,
                 game_biz: "nap_global",
@@ -7233,12 +7232,8 @@
                     for (; ; )
                         switch (e.n) {
                         case 0:
-                            f = t.data
-                            const account = localStorage.getItem(ACCOUNT_KEY)
-                            if (account) {
-                                f.account = account
-                            }
                             return r = t.params,
+                            f = withAccount(t.data),
                             c = g(t, i),
                             e.n = 1,
                             (0,
@@ -7263,12 +7258,8 @@
                     for (; ; )
                         switch (e.n) {
                         case 0:
-                            f = t.data
-                            const account = localStorage.getItem(ACCOUNT_KEY)
-                            if (account) {
-                                f.account = account
-                            }
                             return r = t.params,
+                            f = withAccount(t.data),
                             i = g(t, c),
                             e.n = 1,
                             (0,
@@ -7293,12 +7284,8 @@
                     for (; ; )
                         switch (e.n) {
                         case 0:
-                            f = t.data
-                            const account = localStorage.getItem(ACCOUNT_KEY)
-                            if (account) {
-                                f.account = account
-                            }
                             return r = t.params,
+                            f = withAccount(t.data),
                             i = g(t, m),
                             e.n = 1,
                             (0,
@@ -7349,12 +7336,8 @@
                     for (; ; )
                         switch (e.n) {
                         case 0:
-                            f = t.data
-                            const account = localStorage.getItem(ACCOUNT_KEY)
-                            if (account) {
-                                f.account = account
-                            }
                             return r = t.params,
+                            f = withAccount(t.data),
                             i = g(t, s),
                             e.n = 1,
                             (0,
@@ -7457,12 +7440,8 @@
                     for (; ; )
                         switch (e.n) {
                         case 0:
-                            f = t.data
-                            const account = localStorage.getItem(ACCOUNT_KEY)
-                            if (account) {
-                                f.account = account
-                            }
                             return r = t.params,
+                            f = withAccount(t.data),
                             i = g(t, v),
                             e.n = 1,
                             (0,

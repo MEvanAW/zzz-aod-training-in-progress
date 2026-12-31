@@ -8828,19 +8828,14 @@
                                                 for (; ; )
                                                     switch (t.prev = t.next) {
                                                     case 0:
-                                                        const account = localStorage.getItem(ACCOUNT_KEY)
-                                                        const data = {
-                                                            game_biz: d,
-                                                            lang: E
-                                                        }
-                                                        if (account) {
-                                                            data.account = account
-                                                        }
                                                         return t.abrupt("return", new Promise((function(t, e) {
                                                             (0,
                                                             u.get)({
                                                                 url: "/login/info",
-                                                                data: data
+                                                                data: withAccount({
+                                                                    game_biz: d,
+                                                                    lang: E
+                                                                })
                                                             }).then((function(n) {
                                                                 var r = n || {}
                                                                   , o = r.retcode
