@@ -1119,7 +1119,7 @@
                     url: e
                 });
                 var s = u.url;
-                s.indexOf("mi18n/") < 0 ? (s = c + u.url,
+                s.indexOf("i18n/") < 0 ? (s = c + u.url,
                 "get" === t && (u.data.ts = Date.now())) : a = !0,
                 "get" === t ? (0,
                 o.getJSON)(s, u.data, n, i, {
@@ -2567,7 +2567,7 @@
             development: "https://webstatic-test.hoyoverse.com/admin/mi18n/",
             test: "https://webstatic-test.hoyoverse.com/admin/mi18n/",
             prerelease: "https://webstatic-pre.hoyoverse.com/admin/mi18n/",
-            production: `${host}/admin/mi18n/`
+            production: `${host}/content/i18n/`
         },
         e.MI18N_BIZ = {
             default: {

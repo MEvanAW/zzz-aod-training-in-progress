@@ -24457,7 +24457,7 @@
                 cn: "https://act-webstatic-pre.mihoyo.com/font_generate/"
             },
             prod: {
-                sea: `${host}/font_generate/`,
+                sea: `${host}/content/fonts/`,
                 cn: "https://act-webstatic.mihoyo.com/font_generate/"
             }
         }, P = {
@@ -63253,16 +63253,16 @@
                     },
                     s3: {
                         inner: {
-                            prd: `${host}/admin/mi18n`,
-                            sea: `${host}/admin/mi18n`,
+                            prd: `${host}/content/i18n`,
+                            sea: `${host}/content/i18n`,
                             pre: "https://webstatic-pre.hoyoverse.com/admin/mi18n",
                             presea: "https://webstatic-pre.hoyoverse.com/admin/mi18n",
                             test: "https://webstatic-test.hoyoverse.com/admin/mi18n",
                             testsea: "https://webstatic-test.hoyoverse.com/admin/mi18n"
                         },
                         default: {
-                            prd: `${host}/admin/mi18n`,
-                            sea: `${host}/admin/mi18n`,
+                            prd: `${host}/content/i18n`,
+                            sea: `${host}/content/i18n`,
                             pre: "https://webstatic-pre.hoyoverse.com/admin/mi18n",
                             presea: "https://webstatic-pre.hoyoverse.com/admin/mi18n",
                             test: "https://webstatic-test.hoyoverse.com/admin/mi18n",
@@ -63280,7 +63280,7 @@
                         },
                         default: {
                             prd: "https://fastcdn.mihoyo.com/mi18n",
-                            sea: `${host}/mi18n`,
+                            sea: `${host}/content/i18n`,
                             pre: "https://fastcdn-pre.mihoyo.com/mi18n",
                             presea: "https://fastcdn-pre.hoyoverse.com/mi18n",
                             test: "https://fastcdn-test.mihoyo.com/mi18n",
@@ -69585,16 +69585,16 @@
                 s3: {
                     private: {},
                     inner: {
-                        prd: `${host}/admin/mi18n`,
-                        sea: `${host}/admin/mi18n`,
+                        prd: `${host}/content/i18n`,
+                        sea: `${host}/content/i18n`,
                         pre: "https://webstatic-pre.hoyoverse.com/admin/mi18n",
                         presea: "https://webstatic-pre.hoyoverse.com/admin/mi18n",
                         test: "https://webstatic-test.hoyoverse.com/admin/mi18n",
                         testsea: "https://webstatic-test.hoyoverse.com/admin/mi18n"
                     },
                     default: {
-                        prd: `${host}/admin/mi18n`,
-                        sea: `${host}/admin/mi18n`,
+                        prd: `${host}/content/i18n`,
+                        sea: `${host}/content/i18n`,
                         pre: "https://webstatic-pre.hoyoverse.com/admin/mi18n",
                         presea: "https://webstatic-pre.hoyoverse.com/admin/mi18n",
                         test: "https://webstatic-test.hoyoverse.com/admin/mi18n",
@@ -69620,7 +69620,7 @@
                     },
                     default: {
                         prd: "https://fastcdn.mihoyo.com/mi18n",
-                        sea: `${host}/mi18n`,
+                        sea: `${host}/content/i18n`,
                         pre: "https://fastcdn-pre.mihoyo.com/mi18n",
                         presea: "https://fastcdn-pre.hoyoverse.com/mi18n",
                         test: "https://fastcdn-test.mihoyo.com/mi18n",
@@ -107492,7 +107492,7 @@
             }
             )
         }, pe = {
-            cn: `${host}/admin/mi18n/plat_cn/`,
+            cn: `${host}/content/i18n/plat_cn/`,
             sea: "https://webstatic.hoyoverse.com/admin/mi18n/plat_os/"
         }, ve = function(e) {
             var t;
@@ -110249,7 +110249,7 @@
             }
         }()
           , vt = function(e) {
-            return "".concat(at[arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "production"], "/admin/mi18n/")
+            return "".concat(at[arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "production"], "/content/i18n/")
         };
         function mt(e) {
             return ot[e]

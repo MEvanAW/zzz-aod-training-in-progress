@@ -18647,16 +18647,16 @@
                     },
                     s3: {
                         inner: {
-                            prd: `${host}/admin/mi18n`,
-                            sea: `${host}/admin/mi18n`,
+                            prd: `${host}/content/i18n`,
+                            sea: `${host}/content/i18n`,
                             pre: "https://webstatic-pre.hoyoverse.com/admin/mi18n",
                             presea: "https://webstatic-pre.hoyoverse.com/admin/mi18n",
                             test: "https://webstatic-test.hoyoverse.com/admin/mi18n",
                             testsea: "https://webstatic-test.hoyoverse.com/admin/mi18n"
                         },
                         default: {
-                            prd: `${host}/admin/mi18n`,
-                            sea: `${host}/admin/mi18n`,
+                            prd: `${host}/content/i18n`,
+                            sea: `${host}/content/i18n`,
                             pre: "https://webstatic-pre.hoyoverse.com/admin/mi18n",
                             presea: "https://webstatic-pre.hoyoverse.com/admin/mi18n",
                             test: "https://webstatic-test.hoyoverse.com/admin/mi18n",

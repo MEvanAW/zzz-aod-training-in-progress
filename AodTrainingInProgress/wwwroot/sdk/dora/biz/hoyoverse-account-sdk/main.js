@@ -25700,7 +25700,7 @@
                         return this.loadPromise || (this.loadPromise = new Promise((function(t, r) {
                             if (void 0 === window[e.H5LOG_GLOBAL_NAME]) {
                                 var n = document.querySelector("script[src*='/hoyoverse-h5log/']");
-                                n || ((n = document.createElement("script")).src = `${host}/dora/biz/hoyoverse-h5log/v2.1/main.js`,
+                                n || ((n = document.createElement("script")).src = `${host}/sdk/dora/biz/hoyoverse-h5log/v2.1/main.js`,
                                 document.head.appendChild(n)),
                                 n.addEventListener("load", (function() {
                                     t(window[e.H5LOG_GLOBAL_NAME])

@@ -3363,7 +3363,7 @@
     }
     var Ur = "2.10.0"
       , Wr = "APM_PLUS_WEB"
-      , Fr = "/settings/get/webpro.json"
+      , Fr = "/sdk/apm/webpro.json"
       , Xr = "/monitor_web/collect"
       , zr = "APMPLUS"
       , Gr = [Xr, Fr, "/monitor_browser/collect"]

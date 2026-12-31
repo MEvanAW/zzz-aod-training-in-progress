@@ -39,16 +39,16 @@ namespace AodTrainingInProgress.Controllers
                     { "user_activity_info", user!.UserActivityInfoJson },
                     { "sign_pic_resp", new Dictionary<string, object?> {
                         { "sign_pics", new Dictionary<string, object?> {
-                            { "402", "/static-resource-v2/2026/01/26/c237408990a207f589718de2a1602051_3721125691735862444.png" },
-                            { "403", "/static-resource-v2/2026/01/26/dbac15841a78621e79d66469afb184c1_3096649005840529914.png" },
-                            { "404", "/static-resource-v2/2026/01/26/4b54dc58aa016abc4298f7383befab5c_2244646300961124162.png" },
-                            { "405", "/static-resource-v2/2026/01/26/7c892efe04d20570836b83963fb46121_2289415296809994291.png" }
+                            { "402", "/content/sign-pics/402.png" },
+                            { "403", "/content/sign-pics/403.png" },
+                            { "404", "/content/sign-pics/404.png" },
+                            { "405", "/content/sign-pics/405.png" }
                         }},
                         { "line_arts", new Dictionary<string, object?> {
-                            { "402", "/static-resource-v2/2026/01/26/95f7e4e05adf114a6103620d3230dec1_2639819816073073965.png" },
-                            { "403", "/static-resource-v2/2026/01/26/e7dc1bf4e5278c5d956f23f332c5acd0_1196527524428060292.png" },
-                            { "404", "/static-resource-v2/2026/01/26/9c36bbffb0c0ccd9fb5e834512c47dcd_3992324175312587790.png" },
-                            { "405", "/static-resource-v2/2026/01/26/78bc4d6f15effebccd8ce9011104964a_6681535379290711753.png" }
+                            { "402", "/content/sign-pics/402-line-art.png" },
+                            { "403", "/content/sign-pics/403-line-art.png" },
+                            { "404", "/content/sign-pics/404-line-art.png" },
+                            { "405", "/content/sign-pics/405-line-art.png" }
                         }},
                     }},
                     { "token", "wUlD1lMzV2E9NnbckHpvhA:1770112123" },

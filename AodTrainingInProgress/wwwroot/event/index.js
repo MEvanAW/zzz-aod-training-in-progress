@@ -1937,40 +1937,40 @@
           , n = a.QS.mockInGame && u || i.Ay.isGame()
           , o = {
             cn: "https://act-webstatic.mihoyo.com/upload-static-galgame/event/nap_cn/novel/006ded47d94006a8b003fabd9f615dd7/resources.xml",
-            sea: "/upload-static-galgame/event/nap_cn/novel/006ded47d94006a8b003fabd9f615dd7/resources.xml"
+            sea: "/content/story/resources.xml"
         }
           , v = {
             role_1_train: {
                 cn: "https://act-webstatic.mihoyo.com/upload-static-galgame/event/nap_cn/novel/006ded47d94006a8b003fabd9f615dd7/chapters/d3a269694f83523f0b06bf1d35ecbe06.xml",
-                sea: "/upload-static-galgame/event/nap_cn/novel/006ded47d94006a8b003fabd9f615dd7/chapters/d3a269694f83523f0b06bf1d35ecbe06.xml"
+                sea: "/content/story/role_1_train.xml"
             },
             role_2_train: {
                 cn: "https://act-webstatic.mihoyo.com/upload-static-galgame/event/nap_cn/novel/006ded47d94006a8b003fabd9f615dd7/chapters/71c448a4db531ee363cd38d7e64e8671.xml",
-                sea: "/upload-static-galgame/event/nap_cn/novel/006ded47d94006a8b003fabd9f615dd7/chapters/71c448a4db531ee363cd38d7e64e8671.xml"
+                sea: "/content/story/role_2_train.xml"
             },
             role_3_train: {
                 cn: "https://act-webstatic.mihoyo.com/upload-static-galgame/event/nap_cn/novel/006ded47d94006a8b003fabd9f615dd7/chapters/5001e3e1268c1c56aa344d25a7fe90a2.xml",
-                sea: "/upload-static-galgame/event/nap_cn/novel/006ded47d94006a8b003fabd9f615dd7/chapters/5001e3e1268c1c56aa344d25a7fe90a2.xml"
+                sea: "/content/story/role_3_train.xml"
             },
             main_day_1: {
                 cn: "https://act-webstatic.mihoyo.com/upload-static-galgame/event/nap_cn/novel/006ded47d94006a8b003fabd9f615dd7/chapters/196405dea774918b459891b25b6ca49e.xml",
-                sea: "/upload-static-galgame/event/nap_cn/novel/006ded47d94006a8b003fabd9f615dd7/chapters/196405dea774918b459891b25b6ca49e.xml"
+                sea: "/content/story/main_day_1.xml"
             },
             main_day_2: {
                 cn: "https://act-webstatic.mihoyo.com/upload-static-galgame/event/nap_cn/novel/006ded47d94006a8b003fabd9f615dd7/chapters/43243e5051072939c400591700c1b15a.xml",
-                sea: "/upload-static-galgame/event/nap_cn/novel/006ded47d94006a8b003fabd9f615dd7/chapters/43243e5051072939c400591700c1b15a.xml"
+                sea: "/content/story/main_day_2.xml"
             },
             main_day_3: {
                 cn: "https://act-webstatic.mihoyo.com/upload-static-galgame/event/nap_cn/novel/006ded47d94006a8b003fabd9f615dd7/chapters/340acf1ef14f271cdf2bff61c825e07a.xml",
-                sea: "/upload-static-galgame/event/nap_cn/novel/006ded47d94006a8b003fabd9f615dd7/chapters/340acf1ef14f271cdf2bff61c825e07a.xml"
+                sea: "/content/story/main_day_3.xml"
             },
             main_day_4: {
                 cn: "https://act-webstatic.mihoyo.com/upload-static-galgame/event/nap_cn/novel/006ded47d94006a8b003fabd9f615dd7/chapters/7341ed174a6e6488365d872271fd643d.xml",
-                sea: "/upload-static-galgame/event/nap_cn/novel/006ded47d94006a8b003fabd9f615dd7/chapters/7341ed174a6e6488365d872271fd643d.xml"
+                sea: "/content/story/main_day_4.xml"
             },
             main_day_5: {
                 cn: "https://act-webstatic.mihoyo.com/upload-static-galgame/event/nap_cn/novel/006ded47d94006a8b003fabd9f615dd7/chapters/ce5e9667d560acbc2d8b6dda92a48dd0.xml",
-                sea: "/upload-static-galgame/event/nap_cn/novel/006ded47d94006a8b003fabd9f615dd7/chapters/ce5e9667d560acbc2d8b6dda92a48dd0.xml"
+                sea: "/content/story/main_day_5.xml"
             }
         }
           , l = m(m(m(m(m({}, "".concat(a.p4 ? "hyl" : "mhy", "_presentation_style"), "fullscreen"), "".concat(a.p4 ? "hyl" : "mhy", "_landscape"), "true"), "".concat(a.p4 ? "hyl" : "mhy", "_auth_required"), "true"), "".concat(a.p4 ? "hyl" : "mhy", "_hide_status_bar"), "true"), "game_biz", a.p4 ? "nap_global" : "nap_cn")
